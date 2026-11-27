@@ -16,3 +16,4 @@ jobs:
         with:
           CREDLY_USER: "oliver-kemeny"
           NUMBER_LAST_BADGES: 0
+          BADGE_SIZE: 110
